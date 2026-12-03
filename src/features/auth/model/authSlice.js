@@ -1,49 +1,62 @@
+
 import { createSlice } from "@reduxjs/toolkit";
 
 const STORAGE_KEY = "user";
 
-function loadUser() {
-    try {
-        const saved = localStorage.getItem(STORAGE_KEY);
-        if (!saved) return null;
+// Восстанавливаем пользователя после перезагрузки страницы
+const loadUser = () => {
+  try {
+    const savedUser = localStorage.getItem(STORAGE_KEY);
 
-        // Если в localStorage остался старый объект с паролем — вычищаем
-        const user = JSON.parse(saved);
-        delete user.password;
-        return user;
-    } catch {
-        localStorage.removeItem(STORAGE_KEY);
-        return null;
+    if (!savedUser) return null;
+
+    const user = JSON.parse(savedUser);
+
+    if (!user || typeof user !== "object" || !user.id || !user.role) {
+      localStorage.removeItem(STORAGE_KEY);
+      return null;
     }
-}
+
+    // На всякий случай удаляем пароль
+    const { password, ...safeUser } = user;
+
+    return safeUser;
+  } catch {
+    localStorage.removeItem(STORAGE_KEY);
+    return null;
+  }
+};
 
 const savedUser = loadUser();
 
 const initialState = {
-    user: savedUser,
-    isAuthenticated: !!savedUser
-}
+  user: savedUser,
+  isAuthenticated: !!savedUser,
+};
 
 const authSlice = createSlice({
-    name: 'auth',
-    initialState,
-    reducers: {
-        setUser: (state, action) => {
-            state.user = action.payload;
-            state.isAuthenticated = true;
+  name: "auth",
+  initialState,
 
-            localStorage.setItem(STORAGE_KEY, JSON.stringify(action.payload));
-        },
+  reducers: {
+    setUser: (state, action) => {
+      const { password, ...safeUser } = action.payload;
 
-        logout: (state) => {
-            state.user = null;
-            state.isAuthenticated = false;
+      state.user = safeUser;
+      state.isAuthenticated = true;
 
-            localStorage.removeItem(STORAGE_KEY);
-        }
-    }
-})
+      localStorage.setItem(STORAGE_KEY, JSON.stringify(safeUser));
+    },
 
-export const { setUser, logout } = authSlice.actions
+    logout: (state) => {
+      state.user = null;
+      state.isAuthenticated = false;
 
-export default authSlice.reducer
+      localStorage.removeItem(STORAGE_KEY);
+    },
+  },
+});
+
+export const { setUser, logout } = authSlice.actions;
+
+export default authSlice.reducer;

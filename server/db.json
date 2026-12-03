@@ -270,6 +270,30 @@
       },
       "statistics": {},
       "id": "qo-uAX5iTx4"
+    },
+    {
+      "firstName": "Olimkhuja",
+      "lastName": "Shodmonov Shodmonov Olimkhuja",
+      "middleName": "",
+      "phone": "",
+      "email": "programmerolimjon@icloud.com",
+      "birthDate": "",
+      "gender": "",
+      "avatar": "",
+      "address": "",
+      "education": "",
+      "groupId": 0,
+      "courseId": 0,
+      "status": "active",
+      "enrollmentDate": "2026-12-03",
+      "parent": {
+        "name": "",
+        "phone": "",
+        "relationship": ""
+      },
+      "statistics": {},
+      "grades": [],
+      "id": "Qy8ODtHx22A"
     }
   ],
   "groups": [
@@ -362,6 +386,16 @@
       "role": "student",
       "studentId": "1",
       "avatar": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRp-3g1udrxhouw0RaTCo-rU148nC24iX3dh0SfryLqTA&s=10"
+    },
+    {
+      "firstName": "Olimkhuja",
+      "lastName": "Shodmonov Shodmonov Olimkhuja",
+      "email": "programmerolimjon@icloud.com",
+      "password": "123456789",
+      "role": "student",
+      "studentId": "Qy8ODtHx22A",
+      "avatar": "",
+      "id": "3O654snHMPs"
     }
   ],
   "products": [

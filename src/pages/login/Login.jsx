@@ -1,5 +1,5 @@
 import { useState } from "react";
-import { useNavigate } from "react-router-dom";
+import { Link, useNavigate } from "react-router-dom";
 
 import {
     FaEnvelope,
@@ -449,6 +449,18 @@ export default function Login() {
                             </button>
 
                         </form>
+
+
+                        <p className="mt-7 text-center text-sm text-gray-500">
+                            Нет аккаунта?{" "}
+                            <Link
+                                to="/register"
+                                className="font-semibold text-[#007ac0] hover:underline"
+                            >
+                                Зарегистрироваться
+                            </Link>
+                        </p>
+
 
 
                         {/* DEMO ACCOUNTS */}
