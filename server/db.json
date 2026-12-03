@@ -1,0 +1,394 @@
+{
+  "students": [
+    {
+      "id": "1",
+      "firstName": "Али",
+      "lastName": "Каримов",
+      "middleName": "Рустамович",
+      "phone": "+992900000001",
+      "email": "ali.karimov@example.com",
+      "birthDate": "2007-04-15",
+      "gender": "male",
+      "avatar": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRp-3g1udrxhouw0RaTCo-rU148nC24iX3dh0SfryLqTA&s=10",
+      "address": "г. Душанбе",
+      "groupId": 1,
+      "courseId": 1,
+      "status": "active",
+      "enrollmentDate": "2026-01-10",
+      "education": "11 класс",
+      "parent": {
+        "name": "Каримов Рустам",
+        "phone": "+992900000101",
+        "relationship": "отец"
+      },
+      "statistics": {
+        "averageGrade": 4.7,
+        "attendance": 96,
+        "completedLessons": 42,
+        "missedLessons": 2
+      },
+      "grades": [
+        {
+          "id": 1,
+          "subject": "HTML",
+          "score": 5,
+          "date": "2026-08-01",
+          "status": "Присутствовал"
+        },
+        {
+          "id": 2,
+          "subject": "CSS",
+          "score": 4,
+          "date": "2026-08-05",
+          "status": "Присутствовал"
+        },
+        {
+          "id": 3,
+          "subject": "JavaScript",
+          "score": 5,
+          "date": "2026-08-10",
+          "status": "Присутствовал"
+        },
+        {
+          "id": 4,
+          "subject": "JavaScript",
+          "score": 5,
+          "date": "2026-08-11",
+          "status": "Отсутствовал"
+        },
+        {
+          "id": 5,
+          "subject": "JavaScript",
+          "score": 0,
+          "date": "2026-08-12",
+          "status": "Отсутствовал"
+        },
+        {
+          "id": 6,
+          "subject": "JavaScript",
+          "score": 5,
+          "date": "2026-08-13",
+          "status": "Отсутствовал"
+        }
+      ]
+    },
+    {
+      "id": "2",
+      "firstName": "Мадина",
+      "lastName": "Саидова",
+      "middleName": "Фарходовна",
+      "phone": "+992900000002",
+      "email": "madina.saidova@example.com",
+      "birthDate": "2008-09-21",
+      "gender": "female",
+      "avatar": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQlINmpKeXVee3pftITT5FtrVPtuX_sTGSDI0kvamTQjA&s=10",
+      "address": "г. Худжанд",
+      "groupId": 1,
+      "courseId": 1,
+      "status": "active",
+      "enrollmentDate": "2026-01-12",
+      "education": "10 класс",
+      "parent": {
+        "name": "Саидов Фарход",
+        "phone": "+992900000102",
+        "relationship": "отец"
+      },
+      "statistics": {
+        "averageGrade": 4.9,
+        "attendance": 98,
+        "completedLessons": 44,
+        "missedLessons": 1
+      },
+      "grades": [
+        {
+          "id": 4,
+          "subject": "HTML",
+          "score": 78,
+          "date": "2026-08-01",
+          "status": "Отсутствовал"
+        },
+        {
+          "id": 5,
+          "subject": "CSS",
+          "score": 65,
+          "date": "2026-08-05",
+          "status": "Отсутствовал"
+        },
+        {
+          "id": 6,
+          "subject": "JavaScript",
+          "score": 67,
+          "date": "2026-08-10",
+          "status": "Присутствовал"
+        }
+      ]
+    },
+    {
+      "id": "3",
+      "firstName": "Саид",
+      "lastName": "Назаров",
+      "middleName": "Джамшедович",
+      "phone": "+992900000003",
+      "email": "said.nazarov@example.com",
+      "birthDate": "2006-12-03",
+      "gender": "male",
+      "avatar": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTSuJxruKI4Dzpax96RDs4byyus5J7xpph9moTDEt5DoA&s=10",
+      "address": "г. Душанбе",
+      "groupId": 2,
+      "courseId": 2,
+      "status": "active",
+      "enrollmentDate": "2026-02-01",
+      "education": "11 класс",
+      "parent": {
+        "name": "Назаров Джамшед",
+        "phone": "+992900000103",
+        "relationship": "отец"
+      },
+      "statistics": {
+        "averageGrade": 4.3,
+        "attendance": 91,
+        "completedLessons": 38,
+        "missedLessons": 4
+      },
+      "grades": [
+        {
+          "id": 7,
+          "subject": "JavaScript",
+          "score": 4,
+          "date": "2026-08-01",
+          "status": "Присутствовал"
+        },
+        {
+          "id": 8,
+          "subject": "React",
+          "score": 5,
+          "date": "2026-08-05",
+          "status": "Отсутствовал"
+        },
+        {
+          "id": 9,
+          "subject": "Redux",
+          "score": 4,
+          "date": "2026-08-10",
+          "status": "Присутствовал"
+        }
+      ]
+    },
+    {
+      "firstName": "poiuyt",
+      "lastName": "ertyuiop",
+      "middleName": "poiuytr",
+      "phone": "rtyuiop",
+      "email": "oiuy@ertyui",
+      "birthDate": "2006-10-10",
+      "gender": "male",
+      "address": "oiuytr",
+      "education": "rtyuio",
+      "groupId": 2,
+      "courseId": 1,
+      "status": "inactive",
+      "enrollmentDate": "275760-08-09",
+      "parent": {
+        "name": "Шодмонов Олимхуча Ахрорхучаевич",
+        "phone": "+992987745030",
+        "relationship": "отец"
+      },
+      "statistics": {},
+      "grades": [
+        {
+          "id": 4,
+          "subject": "HTML",
+          "score": 78,
+          "date": "2026-08-01",
+          "status": "Отсутствовал"
+        }
+      ],
+      "id": "bTknS7dCwP8"
+    },
+    {
+      "firstName": "Ali",
+      "lastName": "",
+      "middleName": "",
+      "phone": "",
+      "email": "",
+      "birthDate": "",
+      "gender": "",
+      "address": "",
+      "education": "",
+      "groupId": 0,
+      "courseId": 0,
+      "status": "active",
+      "enrollmentDate": "",
+      "parent": {
+        "name": "",
+        "phone": "",
+        "relationship": ""
+      },
+      "statistics": {},
+      "id": "yExMVyuuNEk"
+    },
+    {
+      "firstName": "Ali",
+      "lastName": "",
+      "middleName": "",
+      "phone": "",
+      "email": "",
+      "birthDate": "",
+      "gender": "",
+      "address": "",
+      "education": "",
+      "groupId": 0,
+      "courseId": 0,
+      "status": "active",
+      "enrollmentDate": "",
+      "parent": {
+        "name": "",
+        "phone": "",
+        "relationship": ""
+      },
+      "statistics": {},
+      "id": "zXVotFWtBZQ"
+    },
+    {
+      "firstName": "Olimkhuja Shodmonov",
+      "lastName": "Shodmonov Olimkhuja",
+      "middleName": "",
+      "phone": "+992987745030",
+      "email": "khujacode@gmail.com",
+      "birthDate": "",
+      "gender": "",
+      "address": "",
+      "education": "",
+      "groupId": 0,
+      "courseId": 0,
+      "status": "active",
+      "enrollmentDate": "",
+      "parent": {
+        "name": "",
+        "phone": "",
+        "relationship": ""
+      },
+      "statistics": {},
+      "id": "qo-uAX5iTx4"
+    }
+  ],
+  "groups": [
+    {
+      "id": "1",
+      "name": "Frontend-01",
+      "courseId": 1,
+      "teacherId": 1,
+      "schedule": "Пн, Ср, Пт 18:00",
+      "room": "101",
+      "status": "active"
+    },
+    {
+      "id": "2",
+      "name": "React-01",
+      "courseId": 2,
+      "teacherId": 2,
+      "schedule": "Вт, Чт 19:00",
+      "room": "102",
+      "status": "active"
+    }
+  ],
+  "courses": [
+    {
+      "id": "1",
+      "name": "Frontend Development",
+      "description": "HTML, CSS, JavaScript",
+      "duration": "6 месяцев",
+      "price": 600
+    },
+    {
+      "id": "2",
+      "name": "React Development",
+      "description": "React, Redux Toolkit, API",
+      "duration": "4 месяца",
+      "price": 500
+    }
+  ],
+  "teachers": [
+    {
+      "name": "щшгн",
+      "surname": "енгшщ",
+      "phone": "9876",
+      "email": "khuja@gmail.com",
+      "specialization": "fullstack",
+      "experience": 5,
+      "city": "Khujand",
+      "status": "active",
+      "id": "7ZtuYW6i_0A"
+    },
+    {
+      "avatar": "https://avatars.mds.yandex.net/i?id=ba38dd51fa8d316de8c960da55262b7e073a4f62-10869728-images-thumbs&n=13",
+      "name": "Shodmonov Olimkuhja",
+      "surname": "Ахрорхучаевич",
+      "phone": "+992987745030",
+      "email": "khujacode2@gmail.com",
+      "specialization": "frontend",
+      "experience": 2,
+      "city": "Khujand",
+      "status": "active",
+      "id": "nqHfx6FMWV4"
+    }
+  ],
+  "users": [
+    {
+      "id": "1",
+      "firstName": "Олим",
+      "lastName": "Шодмонов",
+      "email": "admin@itschool.tj",
+      "password": "123456",
+      "role": "admin",
+      "avatar": ""
+    },
+    {
+      "id": "2",
+      "firstName": "Фарид",
+      "lastName": "Хакимов",
+      "email": "mentor@itschool.tj",
+      "password": "123456",
+      "role": "mentor",
+      "teacherId": "2",
+      "avatar": ""
+    },
+    {
+      "id": "3",
+      "firstName": "Али",
+      "lastName": "Каримов",
+      "email": "khuja@example.com",
+      "password": "123456",
+      "role": "student",
+      "studentId": "1",
+      "avatar": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRp-3g1udrxhouw0RaTCo-rU148nC24iX3dh0SfryLqTA&s=10"
+    }
+  ],
+  "products": [
+    {
+      "image": "https://avatars.mds.yandex.net/i?id=fbeb2ff670e46032419c33697573e7b28ba43a46-12325159-images-thumbs&n=13",
+      "title": "лорпа",
+      "description": "апро\n",
+      "category": "tech",
+      "categoryName": "Техника",
+      "price": 2500,
+      "stock": 5,
+      "sold": 0,
+      "status": "active",
+      "id": "X_BjnWAZsBc"
+    },
+    {
+      "image": "https://avatars.mds.yandex.net/i?id=fbeb2ff670e46032419c33697573e7b28ba43a46-12325159-images-thumbs&n=13",
+      "title": "лвыьлвьлы",
+      "description": "влыьвлывьыль",
+      "category": "tech",
+      "categoryName": "Техника",
+      "price": 4500,
+      "stock": 70,
+      "sold": 0,
+      "status": "active",
+      "id": "UWOCJsd1vIk"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
